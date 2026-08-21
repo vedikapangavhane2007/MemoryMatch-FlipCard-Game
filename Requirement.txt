@@ -1,0 +1,5 @@
+# Memory Match Game Dependencies
+# Built-in Python modules used (Python 3.x required)
+# tkinter (included with standard Python installation on Windows)
+# random
+# time
