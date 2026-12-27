@@ -1,8 +1,0 @@
-{
-  "app_name": "Memory Match Game",
-  "version": "1.0.0",
-  "author": "Vedika",
-  "entry_point": "App/source code/vedika.py",
-  "icon": "icon.ico",
-  "license": "MIT"
-}
